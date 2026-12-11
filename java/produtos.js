@@ -1,7 +1,7 @@
 const produtos = [
     ["Tinta Acrílica", "Uma tinta acrílica 37ml resistente a lavagem.", "Pintura", 6.89, "./img/tinta-acrilica.jpg"],
-    ["Linhas para costura", "Um fio de algodão para costura, alta qualidade, 500m ; 125g", "Costura", 17.73, "../img/linha-costura.jpg"],
-    ["Massa para Biscuit", "90g e natural.", "Modelagem", 16.70, "../img/biscuit.jpg"],
+    ["Linhas para costura", "Um fio de algodão para costura, alta qualidade, 500m ; 125g", "Costura", 17.73, "./img/linha-costura.jpg"],
+    ["Massa para Biscuit", "90g e natural.", "Modelagem", 16.70, "./img/biscuit.jpg"],
     ["Kit Estecas", "16 ferramentas para massas e argila", "Modelagem", 800.00, "./img/estecas-kit.jpg"],
     ["Kit pincéis", "16 pincéis para diferentes técnicas de pintura.", "Pintura", 56.78, "./img/pinceis-kit.jpg"],
     ["Kit de costura", "Kit de costura completo de alta qualidade.", "Costura", 59.99, "./img/kit-costura.jpg"],
