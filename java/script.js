@@ -8,20 +8,33 @@ const iconesCategoria = {
 
 function exibirProdutos(lista) {
     container.innerHTML = "";
+    if (lista.length === 0) {
+        const mensagem = document.createElement("p");
+        mensagem.className = "col-12 text-center text-muted py-4";
+        mensagem.setAttribute("role", "status");
+        mensagem.textContent = "Nenhum produto encontrado.";
+        container.appendChild(mensagem);
+        return;
+    }
+
     lista.forEach(produto => {
-        const card = document.createElement("div");
-        card.className = "card";
+        const coluna = document.createElement("div");
+        coluna.className = "col-12 col-sm-6 col-lg-3";
         const categoria = produto[2];
         const icone = iconesCategoria[categoria.toLowerCase()] || "🏷️";
-        card.innerHTML = `
-            <img src="${produto[4]}" alt="${produto[0]}">
-            <span class="icone-categoria" aria-label="Categoria: ${categoria}" title="${categoria}">${icone}</span>
-            <h3>${produto[0]}</h3>
-            <p class="categoria">${categoria}</p>
-            <p class="descricao">${produto[1]}</p>
-            <p class="preco">R$ ${Number(produto[3]).toFixed(2)}</p>
+        coluna.innerHTML = `
+            <article class="card h-100">
+                <img class="card-img-top" src="${produto[4]}" alt="${produto[0]}">
+                <span class="icone-categoria" aria-label="Categoria: ${categoria}" title="${categoria}">${icone}</span>
+                <div class="card-body">
+                    <h2 class="card-title h5">${produto[0]}</h2>
+                    <p class="categoria">${categoria}</p>
+                    <p class="card-text">${produto[1]}</p>
+                    <p class="preco fw-bold">R$ ${Number(produto[3]).toFixed(2)}</p>
+                </div>
+            </article>
         `;
-        container.appendChild(card);
+        container.appendChild(coluna);
     });
 }
 

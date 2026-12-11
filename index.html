@@ -2,18 +2,37 @@
 <html lang="pt-BR">
 <head>
     <title>Art Stars Catalogue</title>
-    <link rel="stylesheet" href="../style.css">
+<link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+  rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
     <center><header>
         <div class="logo">
-            <img class="imgpe" src="../img/logoprincipal.png">
+            <img class="imgpe" src="./img/logoprincipal.png">
             Art Stars</div>
-        <input type="text" id="campoBusca" placeholder="Filtrar por nome, descrição ou categoria...">
+        <div class="busca">
+            <label for="campoBusca" class="visually-hidden">Buscar produtos</label>
+            <div class="input-group">
+                <span class="input-group-text">
+                    <img class="imglp" src="./img/lupa.png" alt="">
+                </span>
+                <input type="search" class="form-control" id="campoBusca" placeholder="Pesquise o produto desejado">
+            </div>
+        </div>
     </header>
     </center>
-    <main id="conteudoCatalogo" class="catalogo-container"></main>
-    <script src="../java/produtos.js"></script>
-    <script src="../java/script.js"></script>
+ <main class="container py-4">
+    <section aria-label="Catálogo de produtos">
+      <div id="conteudoCatalogo" class="row g-3"></div>
+    </section>
+  </main>
+  <footer class="rodape text-center py-3">
+    <small>&copy; 2026 Art Stars — Desenvolvido por Lais Pereira.</small>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./java/produtos.js"></script>
+    <script src="./java/script.js"></script>
 </body>
 </html>

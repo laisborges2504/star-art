@@ -38,7 +38,6 @@ body {
     border-radius: 4px;
 }
 
-
 .logo {
     font-family: 'Pacifico', cursive;
     align-self: flex-start;
@@ -52,6 +51,14 @@ body {
     
 }
 
+.busca {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 420px;
+    margin: 10px auto 0;
+}
 
 header {
     padding-right: 0px;
@@ -60,10 +67,23 @@ header {
     background-color: #9876a8;
     padding-bottom: 20px;
     margin-bottom: 20px;
-    border-bottom: 2px solid round #ffffff;
+    border-bottom: 2px solid #ffffff;
 }
 
 .imgpe {
     width: 70px;
     height: 70px;
+}
+
+.imglp {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.rodape {
+    background-color: #9876a8;
+    color: #ffffff;
+    margin-top: 24px;
+    border-radius: 10px;
 }
